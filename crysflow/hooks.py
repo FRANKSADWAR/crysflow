@@ -1,9 +1,14 @@
 app_name = "crysflow"
 app_title = "Crystal Flow App"
 app_publisher = "Victor Mandela"
-app_description = "An extention App for the core Frappe Apps"
+app_description = "An extension App for the core Frappe Apps"
 app_email = "vickadwar@gmail.com"
-app_license = "mit"
+app_license = "MIT"
+
+override_whitelisted_methods = {
+    "frappe.twofactor.send_token_via_sms": "crysflow.api.send_sms_otp"
+}
+
 
 # Apps
 # ------------------
@@ -241,4 +246,6 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
+
+
 

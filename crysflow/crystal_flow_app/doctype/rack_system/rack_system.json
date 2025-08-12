@@ -1,0 +1,51 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-06-01 10:55:53.859738",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "fg_rack_section",
+  "fg_rack"
+ ],
+ "fields": [
+  {
+   "bold": 1,
+   "fieldname": "fg_rack_section",
+   "fieldtype": "Section Break",
+   "label": "FG Rack"
+  },
+  {
+   "fieldname": "fg_rack",
+   "fieldtype": "Data",
+   "label": "FG Rack"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-01 11:29:30.282271",
+ "modified_by": "Administrator",
+ "module": "Crystal Flow App",
+ "name": "Rack System",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "fg_rack",
+ "translated_doctype": 1
+}
